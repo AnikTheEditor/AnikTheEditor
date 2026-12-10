@@ -68,7 +68,8 @@
 
 ### 📊 GitHub Overview
 
+### 📊 GitHub Activity
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnikTheEditor&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnikTheEditor&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com?user=AnikTheEditor&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
